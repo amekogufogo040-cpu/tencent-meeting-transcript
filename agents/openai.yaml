@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯会议逐字稿"
+  short_description: "批量并行提取腾讯会议录制并生成 Markdown 逐字稿"
+  default_prompt: "Use $tencent-meeting-transcript to batch-convert these Tencent Meeting recording links into Markdown transcripts."
